@@ -1,0 +1,11 @@
+Puppet ilorest module
+===============
+
+ilorest is a puppet module that installs the [Python ilorest library](https://github.com/HewlettPackard/python-ilorest-library) and runs a handful of examples included in the library. Currently ilorest works with Windows Server and any 'nix distribution.
+
+ilorest was written primarily as an example for server administrators to use as a template or basis for writing their own modules using the ilorest library. ilorest installs the ilorest library as part of the installation to preserve idempotency along with managing the example scripts.
+
+Documentation
+-------------
+* `Installation Guide <wiki/Installation-Guide>`_
+* `References <wiki/Class-References>`_
