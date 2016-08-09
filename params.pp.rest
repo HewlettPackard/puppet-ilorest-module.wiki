@@ -1,0 +1,11 @@
+params.pp
+===========
+
+params.pp stores the parameters defaults. The defaults are used if no parameters are supplied to init.pp unless the node definition overrides it.
+
+```puppet
+  $ilo_username = "username"
+  $ilo_password = "password"
+  $ilo_ip       = "10.0.0.100"
+```
+Default parameters are listed here. These are hardcoded and can be changed if you want to have a different default value when setting your own node definitions.
