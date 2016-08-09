@@ -1,0 +1,9 @@
+ilorest relies on a few classes to function properly, here you can find references for each class
+
+Classes
+========
+
+* `init.pp: base class <init.pp>`_
+* `params.pp: default parameters class <params.pp>`_
+* `install.pp: dependency installation class <init.pp>`_
+* `service.pp: execution class <init.pp>`_
