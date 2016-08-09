@@ -5,5 +5,5 @@ Classes
 
 * `init.pp: base class <init.pp>`_
 * `params.pp: default parameters class <params.pp>`_
-* `install.pp: dependency installation class <init.pp>`_
-* `service.pp: execution class <init.pp>`_
+* `install.pp: dependency installation class <install.pp>`_
+* `service.pp: execution class <service.pp>`_
