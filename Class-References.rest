@@ -7,4 +7,4 @@ Classes
 * `params.pp: default parameters class <params.pp>`_
 * `install.pp: dependency installation class <install.pp>`_
 * `service.pp: execution class <service.pp>`_
-* `.travis.yml: used by Travis CI <.travis.yml`_
+* `.travis.yml: used by Travis CI <.travis.yml>`_
